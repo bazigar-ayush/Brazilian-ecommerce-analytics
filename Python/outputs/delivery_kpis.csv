@@ -1,0 +1,9 @@
+Metric,Value
+All Delivered Orders,96478.0
+Orders with Valid Dates,96470.0
+Average Delivery Days,12.496848761272934
+On-time Orders,89936.0
+Late Orders,6534.0
+On-time Rate (%),93.22690992018245
+Late Rate (%),6.7730900798175595
+Average Delay for Late Orders (Days),10.620140801958984
