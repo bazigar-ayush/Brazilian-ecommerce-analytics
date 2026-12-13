@@ -46,3 +46,9 @@ Current validation note
 The SQL and Excel analytical baseline is complete. In the Python notebooks, finish the timestamp-based delivery-status reconciliation in 06_delivery_payment_reviews.ipynb, then rerun 07_visualizations.ipynb before presenting Python delivery charts as final. Python delivery metrics should be compared with SQL only after both use the same population and timestamp rules.
 Portfolio highlights
 This project demonstrates relational SQL analysis, data-quality checks, KPI development, dashboard design, exploratory data analysis, visualization, and interpretation of business metrics.
+## Dataset
+This project uses the Brazilian E-Commerce Public Dataset by Olist, available on Kaggle.
+**Source:**
+https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+The dataset contains approximately 100,000 orders from 2016 to 2018 and includes information about customers, orders, products, sellers, payments, reviews and deliveries.
+**Note:** Raw CSV files are not included in this repository. Download the dataset from Kaggle and place the extracted files inside the `Datasets` folder before running the SQL and Python analyses.
