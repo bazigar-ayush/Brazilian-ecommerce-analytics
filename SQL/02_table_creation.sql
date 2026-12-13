@@ -1,6 +1,4 @@
-
 USE olist_ecommerce;
-
 -- 1. CUSTOMERS
 CREATE TABLE customers (
     customer_id VARCHAR(50) PRIMARY KEY,
@@ -9,7 +7,6 @@ CREATE TABLE customers (
     customer_city VARCHAR(100),
     customer_state CHAR(2)
 );
-
 -- 2. GEOLOCATION
 CREATE TABLE geolocation (
     geolocation_zip_code_prefix INT,
@@ -18,7 +15,6 @@ CREATE TABLE geolocation (
     geolocation_city VARCHAR(100),
     geolocation_state CHAR(2)
 );
-
 -- 3. ORDER ITEMS
 CREATE TABLE order_items (
     order_id VARCHAR(50),
@@ -29,7 +25,6 @@ CREATE TABLE order_items (
     price DECIMAL(12,2),
     freight_value DECIMAL(12,2)
 );
-
 -- 4. ORDER PAYMENTS
 CREATE TABLE order_payments (
     order_id VARCHAR(50),
@@ -38,7 +33,6 @@ CREATE TABLE order_payments (
     payment_installments INT,
     payment_value DECIMAL(12,2)
 );
-
 -- 5. ORDER REVIEWS
 CREATE TABLE order_reviews (
     review_id VARCHAR(50),
@@ -49,7 +43,6 @@ CREATE TABLE order_reviews (
     review_creation_date DATETIME,
     review_answer_timestamp DATETIME
 );
-
 -- 6. ORDERS
 CREATE TABLE orders (
     order_id VARCHAR(50) PRIMARY KEY,
@@ -61,7 +54,6 @@ CREATE TABLE orders (
     order_delivered_customer_date DATETIME,
     order_estimated_delivery_date DATETIME
 );
-
 -- 7. PRODUCTS
 CREATE TABLE products (
     product_id VARCHAR(50) PRIMARY KEY,
@@ -74,7 +66,6 @@ CREATE TABLE products (
     product_height_cm INT,
     product_width_cm INT
 );
-
 -- 8. SELLERS
 CREATE TABLE sellers (
     seller_id VARCHAR(50) PRIMARY KEY,
@@ -82,7 +73,6 @@ CREATE TABLE sellers (
     seller_city VARCHAR(100),
     seller_state CHAR(2)
 );
-
 -- 9. CATEGORY TRANSLATION
 CREATE TABLE category_translation (
     product_category_name VARCHAR(150),
